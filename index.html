@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HIDIC AI CIRCUIT · 하이딕 AI 서킷 | Windows 다운로드</title>
+<meta name="description" content="57개 부품에서 필요한 것을 고르고, 외부 AI에 보낼 질문을 만들어 UNO R3로 실습하세요.">
+<link rel="icon" href="hidic.ico">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#64efda;--line:#243249;--soft:#b7c6dc}
+body{margin:0;background:#090f1e;color:#f4f8ff;font:17px/1.72 "Segoe UI","Malgun Gothic",sans-serif;letter-spacing:-.028em;word-break:keep-all}
+.wrap{width:min(1150px,89%);margin:auto}
+a{color:inherit;text-decoration:none}a:hover,summary:hover{color:var(--mint)}:focus-visible{outline:3px solid #f2cd87;outline-offset:5px}
+header,.brand,nav,.download,.links,.meta{display:flex;align-items:center}
+header{height:86px;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-weight:750;gap:12px;font-size:19px}
+.brand img{width:42px;height:42px;object-fit:contain}
+nav{gap:34px;color:#d7e2f3;font-size:15px;font-weight:600}
+.hero{display:grid;grid-template-columns:50% 50%;align-items:center;min-height:560px;padding:62px 0 74px}
+.top{background:radial-gradient(ellipse 36% 62% at 77% 49%,#30285c80,transparent),radial-gradient(ellipse 33% 47% at 64% 55%,#06445b77,transparent),linear-gradient(135deg,#0b1426,#090e1d)}
+.chip{width:115%;margin-left:-7%;display:block}
+.eyebrow{font-size:13px;letter-spacing:.15em;color:var(--mint);font-weight:700}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{letter-spacing:-.055em;line-height:1.28}
+h1{font-size:clamp(42px,4.55vw,65px);margin:18px 0 21px}
+h1 span{color:var(--mint);background:linear-gradient(110deg,#63f5d6,#75daff 60%,#b4a2ff);background-clip:text;-webkit-text-fill-color:transparent}
+p{color:var(--soft)}
+.intro{text-wrap:balance;max-width:470px;font-size:clamp(17px,1.4vw,20px)}
+.download{margin:32px 0 14px;gap:13px;padding:16px 24px;border-radius:12px;background:var(--mint);color:#032a2c;font-weight:750;font-size:18px;width:fit-content;box-shadow:0 7px 33px #37cbb81a}
+.download:hover{color:#031e24;background:#9ffae9}
+.meta{font-size:14px;color:#a9bad2;gap:11px;flex-wrap:wrap}
+.meta span+span:before{content:"·";margin-right:11px}
+section,footer{border-top:1px solid var(--line)}
+.showcase{background:linear-gradient(145deg,#101c31,#101527)}
+.demo{display:grid;grid-template-columns:55% 39%;align-items:center;gap:6%;padding-block:84px}
+figure img{width:100%;display:block;border-radius:12px;background:white}
+figure a{display:block;box-shadow:0 20px 54px #02061865;border:6px solid #35465d;border-radius:18px}
+figcaption{color:#aebed5;margin-top:12px;text-align:center;font-size:14px}
+h2{font-size:clamp(30px,2.8vw,40px);margin:12px 0 30px}
+h3{font-size:20px;margin-bottom:7px}
+ol{list-style:none;counter-reset:n;padding:0;margin:0}
+li{position:relative;padding-left:42px;counter-increment:n}
+li:before{content:"0" counter(n);position:absolute;left:0;top:-2px;font-weight:650;letter-spacing:.05em;color:var(--mint);font-size:16px}
+.demo li+li{margin-top:24px}
+li p{font-size:16px}
+.start{padding-block:74px}
+.start ol{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.start li:before{color:#baa7ff}
+.caution{padding-top:24px;margin-top:30px;border-top:1px solid var(--line);font-size:15px}
+footer{background:#080d18;padding:50px 0}
+details{border-bottom:1px solid var(--line);padding-block:16px}
+summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary:after{content:"+";color:var(--mint)}details[open] summary:after{content:"−"}
+details p{font-size:16px;margin:14px 0}details a,.links a,.caution a{color:var(--mint);text-decoration:underline;text-underline-offset:4px}
+.links{flex-wrap:wrap;gap:12px 25px;margin:30px 0 18px;font-size:16px}
+small{font-size:14px;display:block;color:#9cabc1}code{font-size:14px;display:block;padding:13px;background:#141f35;border-radius:8px;word-break:break-all}
+@media(max-width:900px){
+.hero{min-height:0}.demo{grid-template-columns:1fr;gap:36px}.demo figure{order:2}
+.start ol{grid-template-columns:1fr;gap:24px}.demo,.start{padding-block:56px}
+}
+@media(max-width:760px){
+.wrap{width:88%}header{height:72px}.brand{font-size:15px;gap:7px}.brand img{width:30px;height:30px}nav{font-size:14px;gap:16px}
+.hero{display:flex;flex-direction:column;align-items:stretch;padding:46px 0 6px}
+h1{font-size:clamp(35px,9vw,50px);margin:15px 0 16px}
+.chip{width:100%;max-width:410px;align-self:center;margin:2px 0 0}
+.download{margin-top:25px;width:100%;justify-content:center;max-width:365px;padding:15px 10px}
+.meta{gap:7px;font-size:13px}.meta span+span:before{margin-right:7px}
+.eyebrow{font-size:12px}.demo,.start{padding-block:44px}footer{padding:25px 0}
+.links{flex-direction:column;align-items:start}
+}
+@media(max-width:380px){.intro{font-size:16px}.intro br{display:none}}
+@media(max-width:530px){header{height:auto;flex-wrap:wrap;padding:14px 0;gap:8px}.brand{width:100%;font-size:17px}nav{gap:22px}.hero{padding-top:32px}}
+</style>
+<div class="top">
+<header class="wrap"><a class="brand" href="#home"><img src="hidic.ico" width="42" height="42" alt="">HIDIC AI CIRCUIT</a>
+<nav aria-label="주 메뉴"><a href="#guide">사용 가이드</a><a href="#history">변경 이력</a><a href="#license">라이선스</a></nav></header>
+<main id="home" class="hero wrap">
+<div><div class="eyebrow">호환 보드 · Arduino UNO R3</div>
+<h1>부품을 고르고,<br><span>아이디어를 켜세요.</span></h1>
+<p class="intro">AI와 함께 배우는 전자회로와 코딩. <br>부품 선택부터 AI 질문 생성, 코드 업로드까지.</p>
+<a class="download" href="https://github.com/styles0916/hidic-arduino-ai-release/releases/download/v0.1.0/HidicArduino.zip"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Windows 다운로드</a>
+<div class="meta"><span>v0.1.0</span><span>64비트</span><span>무설치 ZIP</span><span>73.0 MB</span></div></div>
+<svg class="chip" viewBox="0 0 640 490" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="edge"><stop stop-color="#61fff0"/><stop offset=".52" stop-color="#56bdec"/><stop offset="1" stop-color="#bb87ff"/></linearGradient>
+<linearGradient id="surface" x2="1" y2="1"><stop stop-color="#296177"/><stop offset=".45" stop-color="#10283d"/><stop offset="1" stop-color="#493675"/></linearGradient>
+<linearGradient id="wall"><stop stop-color="#13394c"/><stop offset=".49" stop-color="#176273"/><stop offset=".51" stop-color="#231943"/><stop offset="1" stop-color="#554581"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#a5d8ff" opacity=".32"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<radialGradient id="fade"><stop offset=".46" stop-color="white"/><stop offset="1"/></radialGradient>
+<mask id="vignette"><rect width="640" height="490" fill="url(#fade)"/></mask>
+<g id="wires" fill="none" stroke-linecap="round">
+<path d="M-93 15H-198L-222 39H-295 M-93 28H-190L-214 52H-255V89H-325 M-93 42H-162L-198 78H-226 M-93 56H-141L-210 125H-318 M-93 70H-135L-181 116V152H-266 M-93 84H-127L-161 118V200 M-93 0H-296 M-93 -15H-198L-222 -39H-295 M-93 -28H-188L-212 -52H-255V-92H-325 M-93 -42H-162L-198 -78H-226 M-93 -56H-141L-210 -125H-318 M-93 -70H-135L-181 -116V-152H-266 M-93 -84H-127L-161 -118V-200"/>
+<path stroke-width="3" d="M-108 -42H-162L-198 -78H-226 M-210 125H-262 M-150 0H-178 M-225 39h-38"/>
+<g fill="#0a192e" stroke-width="2"><circle cx="-226" cy="-78" r="5"/><circle cx="-226" cy="78" r="4"/><circle cx="-181" cy="152" r="4"/><circle cx="-253" cy="0" r="5"/><circle cx="-263" cy="39" r="4"/></g></g>
+<g id="plane"><use href="#wires"/><use href="#wires" transform="rotate(90)"/><use href="#wires" transform="rotate(180)"/><use href="#wires" transform="rotate(270)"/></g>
+<rect id="square" x="-116" y="-116" width="232" height="232" rx="18" transform="matrix(.89 .51 -.89 .51 0 0)"/>
+<g id="pins"><path d="M-94 0H94" stroke-width="21" stroke-dasharray="6 7" /></g>
+</defs>
+<g mask="url(#vignette)"><rect width="640" height="490" fill="url(#dots)"/>
+<g transform="translate(320 273)" stroke-width="1.4">
+<use href="#plane" transform="matrix(.89 .51 -.89 .51 0 0)" stroke="#6499d1" opacity=".38"/>
+<use href="#plane" transform="matrix(.89 .51 -.89 .51 0 0)" stroke="url(#edge)" opacity=".64"/>
+</g></g>
+<g transform="translate(320 273)">
+<use href="#square" y="13" fill="#080f22" stroke="url(#edge)" opacity=".7"/>
+<use href="#square" fill="#132540" stroke="url(#edge)" stroke-width="2"/>
+<g transform="matrix(.89 .51 -.89 .51 0 0)" stroke="#80cacc">
+<use href="#pins" y="122"/><use href="#pins" y="-122"/><use href="#pins" y="122" transform="rotate(90)" stroke="#9987e3"/><use href="#pins" y="-122" transform="rotate(90)" stroke="#9987e3"/>
+</g>
+<use href="#square" y="-16" stroke="url(#edge)" stroke-width="7" filter="url(#glow)"/>
+<use href="#square" y="-16" fill="#101a34" stroke="url(#edge)" stroke-width="3"/>
+<path fill="url(#wall)" d="M-197 -54v26q0 5 10 11L-12 84q12 7 24 0L187 -17q10 -6 10 -11v-26Z"/>
+<use href="#square" y="-54" fill="url(#surface)" stroke="url(#edge)" stroke-width="2"/>
+<g transform="translate(0 -54) scale(.88)"><use href="#square" fill="none" stroke="#bbf6fa" stroke-width="1.2" opacity=".45" stroke-dasharray="2 6"/></g>
+<g transform="translate(0 -68) scale(.72)"><use href="#square" y="9" fill="#131932" stroke="#78e1db"/><use href="#square" fill="url(#surface)" stroke="url(#edge)" stroke-width="3"/></g>
+<g transform="matrix(.89 .51 -.89 .51 0 -68)" fill="#d3fff9" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="84" text-anchor="middle"><text y="28">AI</text></g>
+</g></svg>
+</main></div>
+<section class="showcase"><div class="demo wrap">
+<figure><a href="parts.png" aria-label="부품 선택 화면 크게 보기"><img src="parts.png" alt="LCD 1602와 빨간 LED를 선택한 실제 수업 화면" width="1080" height="694" style="height:auto"></a><figcaption>실제 부품 선택 화면 · 눌러서 크게 보기</figcaption></figure>
+<div><div class="eyebrow">수업 흐름</div><h2>질문에서 실습까지</h2>
+<ol><li><h3>57개 부품에서 골라요</h3><p>센서와 LED를 그림으로 찾고 수량을 정하면 회로 연결 질문이 만들어집니다.</p></li>
+<li><h3>내 생각을 질문으로 바꿔요</h3><p>원하는 동작이나 발명 아이디어를 적고, 완성한 질문을 복사해 ChatGPT 같은 외부 AI에 붙여 넣으세요.</p></li>
+<li><h3>직접 올리고 확인해요</h3><p>검토한 코드를 붙여 넣고 USB 포트를 선택해 업로드하세요. 시리얼 모니터에서 센서값을 읽을 수 있습니다.</p></li></ol></div>
+</div></section>
+<section id="guide"><div class="start wrap"><div class="eyebrow">사용 가이드</div><h2>처음 시작하는 방법</h2>
+<ol><li><h3><a href="https://github.com/styles0916/hidic-arduino-ai-release/releases/download/v0.1.0/HidicArduino.zip">ZIP 다운로드 ↓</a></h3><p>Windows x64 PC에서 받으세요. GitHub 가입은 필요 없습니다.</p></li><li><h3>모두 압축 풀기</h3><p>HidicArduino.zip을 오른쪽 클릭해 압축을 풀고 폴더 전체를 보관하세요.</p></li><li><h3>HidicArduino.exe 실행</h3><p>처음엔 인터넷에 연결하고 코드 업로드 → 설정 및 복구에서 보드 도구를 설치하세요.</p></li></ol>
+<p class="caution">AI 답변에는 오류가 있을 수 있습니다. 전원을 연결하기 전에 교사와 함께 배선과 전압, 코드를 확인하세요. 외부 AI에 학생 개인정보를 입력하지 마세요.　<a href="https://github.com/styles0916/hidic-arduino-ai-release/releases/download/v0.1.0/TEACHER-GUIDE.md">교사용 안내서 받기</a></p></div></section>
+<footer><div class="wrap">
+<div id="history"><h3>변경 이력 · v0.1.0</h3><small>2026-12-16</small></div><details><summary>이번 버전의 주요 기능</summary><p>HIDIC AI CIRCUIT · 하이딕 AI 서킷의 첫 정식 버전입니다.<br>57개 부품으로 회로 연결과 기본·창작 동작별 AI 질문을 만듭니다.<br>Arduino 코드 컴파일·업로드, 라이브러리 관리, 시리얼 모니터와 작업 로그를 제공합니다.<br>시작할 때 최신 정식 버전을 확인합니다. 다운로드와 설치는 사용자가 선택합니다.</p></details>
+<details><summary>기존 버전 업데이트</summary><p>코드 업로드 → 설정 및 복구 → 최신 버전 확인을 누르세요. 새 ZIP을 받은 후 앱을 닫고 이전 폴더를 백업하세요. 새 폴더 전체를 기존 위치에 놓으면 됩니다. 사용자 보드와 라이브러리는 지우지 마세요.</p></details>
+<details><summary>Windows 실행 경고와 SHA-256 확인</summary><p>이 버전은 코드 서명이 없어 Windows에서 게시자를 확인하지 못할 수 있습니다. 출처가 불분명하거나 검증값이 다르면 실행하지 마세요. 학교 PC에서는 관리자에게 문의하세요. 보안 기능을 끄지 마세요.</p><p>다운로드 폴더에서 PowerShell을 열어 아래 명령을 실행하고 Hash 값을 비교하세요.</p><code>Get-FileHash .\HidicArduino.zip -Algorithm SHA256</code><p>HidicArduino.zip</p><code>2B9E2A0A4C510F09050AD4C77D008A04871E4AFB69C170460E6BCB4A9F57919D</code><p>Windows 11 x64를 권장합니다. 화면 표시에는 Microsoft Edge WebView2 Runtime이 필요합니다.</p></details>
+<div class="links" id="license"><a href="https://github.com/styles0916/hidic-arduino-ai-release/releases">이전 버전과 전체 변경 이력 ↗</a><a href="https://github.com/styles0916/hidic-arduino-ai-release/releases/download/v0.1.0/licenses.zip">외부 구성 요소 라이선스</a><a href="https://github.com/styles0916/hidic-arduino-ai-release/releases/download/v0.1.0/arduino-cli-1.6.0-source.zip">Arduino CLI 1.6.0 대응 소스 및 빌드 자료 무료 다운로드</a><a href="https://github.com/styles0916/hidic-arduino-ai-release/releases/download/v0.1.0/SHA256SUMS.txt">SHA-256 목록</a></div>
+<small>Arduino CLI는 GPLv3로 배포됩니다. .NET, Windows Desktop, System.IO.Ports, WebView2 SDK의 고지는 라이선스 자료에 포함되어 있습니다.</small>
+<small>Arduino®는 Arduino S.r.l.의 상표입니다. 하이딕 AI 서킷은 Arduino의 공식 제품이 아닙니다.</small>
+</div></footer></html>
