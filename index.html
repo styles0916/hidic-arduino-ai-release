@@ -34,7 +34,7 @@ section,footer{border-top:1px solid var(--line)}
 .showcase{background:linear-gradient(145deg,#101c31,#101527)}
 .demo{display:grid;grid-template-columns:55% 39%;align-items:center;gap:6%;padding-block:84px}
 figure img{width:100%;display:block;border-radius:12px;background:white}
-figure a{display:block;box-shadow:0 20px 54px #02061865;border:6px solid #35465d;border-radius:18px}
+figure button{display:block;width:100%;padding:0;background:transparent;cursor:zoom-in;box-shadow:0 20px 54px #02061865;border:6px solid #35465d;border-radius:18px}
 figcaption{color:#aebed5;margin-top:12px;text-align:center;font-size:14px}
 h2{font-size:clamp(30px,2.8vw,40px);margin:12px 0 30px}
 h3{font-size:20px;margin-bottom:7px}
@@ -70,6 +70,14 @@ h1{font-size:clamp(35px,9vw,50px);margin:15px 0 16px}
 }
 @media(max-width:380px){.intro{font-size:16px}.intro br{display:none}}
 @media(max-width:530px){header{height:auto;flex-wrap:wrap;padding:14px 0;gap:8px}.brand{width:100%;font-size:17px}nav{gap:22px}.hero{padding-top:32px}}
+#parts-view{padding:0;border:0;background:transparent;color:white;max-width:96vw;max-height:96dvh}
+#parts-view::backdrop{background:rgba(3,9,23,.88)}
+#parts-view header{display:flex;align-items:center;justify-content:space-between;height:52px;padding:0 0 8px;font-size:15px}
+#parts-view button{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid #657591;border-radius:24px;background:#192842;color:white;cursor:pointer;font:inherit}
+#parts-view button:hover{background:#304562}
+#parts-view span{font:26px/1 Arial}
+#parts-view img{display:block;width:auto;height:auto;max-width:96vw;max-height:calc(96dvh - 52px);border-radius:10px}
+body:has(#parts-view:popover-open){overflow:hidden}
 </style>
 <div class="top">
 <header class="wrap"><a class="brand" href="#home"><img src="hidic.ico" width="42" height="42" alt="">HIDIC AI CIRCUIT</a>
@@ -118,7 +126,11 @@ h1{font-size:clamp(35px,9vw,50px);margin:15px 0 16px}
 </g></svg>
 </main></div>
 <section class="showcase"><div class="demo wrap">
-<figure><a href="parts.png" aria-label="부품 선택 화면 크게 보기"><img src="parts.png" alt="LCD 1602와 빨간 LED를 선택한 실제 수업 화면" width="1080" height="694" style="height:auto"></a><figcaption>실제 부품 선택 화면 · 눌러서 크게 보기</figcaption></figure>
+<figure><button type="button" popovertarget="parts-view" aria-label="부품 선택 화면 크게 보기"><img src="parts.png" alt="LCD 1602와 빨간 LED를 선택한 실제 수업 화면" width="1080" height="694" style="height:auto"></button><figcaption>실제 부품 선택 화면 · 눌러서 크게 보기</figcaption></figure>
+<div id="parts-view" popover="auto" role="dialog" aria-label="부품 선택 화면">
+<header>부품 선택 화면<button type="button" popovertarget="parts-view" popovertargetaction="hide" autofocus><span aria-hidden="true">×</span>닫기</button></header>
+<img src="parts.png" alt="LCD 1602와 빨간 LED를 선택한 실제 수업 화면" width="1080" height="694">
+</div>
 <div><div class="eyebrow">수업 흐름</div><h2>질문에서 실습까지</h2>
 <ol><li><h3>57개 부품에서 골라요</h3><p>센서와 LED를 그림으로 찾고 수량을 정하면 회로 연결 질문이 만들어집니다.</p></li>
 <li><h3>내 생각을 질문으로 바꿔요</h3><p>원하는 동작이나 발명 아이디어를 적고, 완성한 질문을 복사해 ChatGPT 같은 외부 AI에 붙여 넣으세요.</p></li>
