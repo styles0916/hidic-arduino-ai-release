@@ -1,0 +1,5 @@
+{
+  "version": "v0.1.0",
+  "notes": "HIDIC AI CIRCUIT · 하이딕 AI 서킷의 첫 정식 버전입니다.\n57개 부품으로 회로 연결과 기본·창작 동작별 AI 질문을 만듭니다.\nArduino 코드 컴파일·업로드, 라이브러리 관리, 시리얼 모니터와 작업 로그를 제공합니다.\n시작할 때 최신 정식 버전을 확인합니다. 다운로드와 설치는 사용자가 선택합니다.",
+  "downloadUrl": "https://styles0916.github.io/hidic-arduino-ai-release/"
+}
